@@ -7,7 +7,16 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#1a1d29">
-<title>HellSubway</title>
+<title>지옥철: 출근길 뚫기</title>
+<!-- 링크 미리보기 (카톡·SNS). 카톡은 이미지 URL 기준으로 캐시를 못 지우므로 이미지를 바꿀 땐 파일명 버전을 올린다. og:url 은 일부러 뺀다 -->
+<meta name="description" content="앞사람 옷 색깔과 같은 버튼을 눌러 지옥철을 뚫어라. 틀리면 찌부. 너는 몇 명까지?">
+<meta property="og:type" content="website">
+<meta property="og:title" content="지옥철: 출근길 뚫기">
+<meta property="og:description" content="앞사람 옷 색깔 = 눌러야 할 대사. 틀리면 찌부. 너는 몇 명까지?">
+<meta property="og:image" content="https://nulma.github.io/hell-subway/og-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   html, body { margin: 0; height: 100%; background: #1a1d29; overflow: hidden; overscroll-behavior: none; }
   body { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
@@ -20,7 +29,7 @@
 </head>
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
-<div id="loading"><div>HellSubway</div><div id="bar"><div></div></div><div id="pct">0%</div><div id="err"></div></div>
+<div id="loading"><div style="font-size:22px;font-weight:800;color:#fff">지옥철</div><div>나 왜 이 출근길이 영원할 것 같지...?</div><div id="bar"><div></div></div><div id="pct">0%</div><div id="err"></div></div>
 <script>
   const canvas = document.getElementById('unity-canvas');
   const loading = document.getElementById('loading');
